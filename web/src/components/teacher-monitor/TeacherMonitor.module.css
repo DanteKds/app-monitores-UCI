@@ -1,0 +1,358 @@
+.page {
+  height: 100dvh;
+  width: 100%;
+  background:
+    radial-gradient(circle at 18% 18%, rgba(13, 97, 83, 0.22), transparent 45%),
+    radial-gradient(circle at 82% 9%, rgba(193, 122, 42, 0.16), transparent 42%),
+    linear-gradient(165deg, #08131b 0%, #0a1118 52%, #10161a 100%);
+  color: #d5e9ea;
+  padding: 0.7rem;
+  overflow: hidden;
+}
+
+.shell {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.header {
+  border: 1px solid rgba(133, 188, 188, 0.22);
+  background: linear-gradient(90deg, rgba(12, 40, 45, 0.9), rgba(10, 27, 34, 0.9));
+  border-radius: 14px;
+  padding: 0.62rem 0.92rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.titleGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.title {
+  font-size: 1.08rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: #f3f9f6;
+}
+
+.subtitle {
+  font-size: 0.83rem;
+  color: #96bcc2;
+}
+
+.statusPills {
+  display: flex;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+}
+
+.headerActions {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.fullscreenButton {
+  border-radius: 8px;
+  border: 1px solid rgba(123, 189, 194, 0.52);
+  background: linear-gradient(180deg, rgba(19, 62, 67, 0.95), rgba(10, 38, 51, 0.95));
+  color: #d8f4f8;
+  padding: 0.36rem 0.6rem;
+  font-size: 0.78rem;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.pill {
+  border: 1px solid rgba(185, 227, 220, 0.35);
+  border-radius: 999px;
+  padding: 0.25rem 0.64rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #b5e5dc;
+  background: rgba(15, 58, 56, 0.55);
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.9fr) minmax(0, 0.95fr);
+  gap: 0.95rem;
+  flex: 1;
+  min-height: 0;
+}
+
+.monitor {
+  border: 1px solid rgba(133, 188, 188, 0.24);
+  border-radius: 16px;
+  padding: 0.72rem;
+  display: grid;
+  grid-template-rows: auto minmax(0, 2.3fr) minmax(0, 1.1fr);
+  gap: 0.72rem;
+  background: linear-gradient(180deg, rgba(5, 17, 24, 0.96), rgba(8, 14, 19, 0.96));
+  box-shadow: inset 0 0 0 1px rgba(14, 53, 62, 0.2);
+  min-height: 0;
+}
+
+.metricGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.5rem;
+}
+
+.metricCard {
+  border: 1px solid rgba(60, 110, 116, 0.52);
+  border-radius: 10px;
+  padding: 0.48rem 0.56rem;
+  background: linear-gradient(180deg, rgba(7, 28, 36, 0.82), rgba(8, 24, 30, 0.9));
+}
+
+.metricLabel {
+  font-size: 0.65rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #95b4b8;
+}
+
+.metricValue {
+  margin-top: 0.18rem;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #ecf7f4;
+}
+
+.waveStack {
+  display: grid;
+  grid-template-rows: repeat(3, minmax(0, 1fr));
+  gap: 0.5rem;
+  min-height: 0;
+}
+
+.loopRow {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.5rem;
+  min-height: 0;
+}
+
+.panel {
+  border: 1px solid rgba(145, 165, 178, 0.28);
+  border-radius: 11px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.panelHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(90deg, rgba(14, 43, 58, 0.9), rgba(15, 33, 44, 0.92));
+  padding: 0.34rem 0.58rem;
+  border-bottom: 1px solid rgba(96, 131, 146, 0.3);
+}
+
+.panelTitle {
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #b0d5df;
+}
+
+.panelUnit {
+  font-size: 0.63rem;
+  color: #7aa1ab;
+}
+
+.panelCanvas {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  display: block;
+  background: #030d13;
+}
+
+.controls {
+  border: 1px solid rgba(133, 188, 188, 0.25);
+  border-radius: 16px;
+  background: linear-gradient(180deg, rgba(9, 20, 28, 0.96), rgba(10, 18, 26, 0.96));
+  padding: 0.85rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.78rem;
+  min-height: 0;
+  overflow: auto;
+}
+
+.controlsHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.controlsTitle {
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: #ecf7f4;
+}
+
+.patientTag {
+  font-size: 0.72rem;
+  padding: 0.26rem 0.5rem;
+  border-radius: 999px;
+  color: #102725;
+  background: linear-gradient(120deg, #62c5b5, #a4edcf);
+  font-weight: 700;
+}
+
+.controlBlock {
+  border: 1px solid rgba(86, 120, 134, 0.4);
+  border-radius: 10px;
+  padding: 0.62rem;
+  background: rgba(12, 28, 38, 0.72);
+}
+
+.controlLabel {
+  display: block;
+  font-size: 0.72rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-bottom: 0.38rem;
+  color: #95b4b8;
+}
+
+.presetSelect {
+  width: 100%;
+  border: 1px solid rgba(113, 161, 173, 0.58);
+  border-radius: 7px;
+  background: #0f2430;
+  color: #e7f6f2;
+  padding: 0.44rem 0.52rem;
+  font-size: 0.89rem;
+}
+
+.presetSummary {
+  margin-top: 0.44rem;
+  font-size: 0.79rem;
+  color: #9bc4ce;
+}
+
+.modeButtons {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.44rem;
+}
+
+.modeButton {
+  border: 1px solid rgba(106, 148, 163, 0.4);
+  border-radius: 8px;
+  background: #132838;
+  color: #c5dee5;
+  font-size: 0.83rem;
+  font-weight: 600;
+  padding: 0.48rem;
+  cursor: pointer;
+}
+
+.modeButtonActive {
+  border-color: rgba(140, 225, 189, 0.86);
+  background: linear-gradient(180deg, #1b645e, #174641);
+  color: #f0fffd;
+}
+
+.sliderRow {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.sliderTop {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.79rem;
+}
+
+.sliderValue {
+  color: #d9eee8;
+  font-variant-numeric: tabular-nums;
+}
+
+.sliderInput {
+  width: 100%;
+  accent-color: #74dbc4;
+}
+
+.footerButtons {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.5rem;
+}
+
+.actionButton {
+  border-radius: 8px;
+  border: 1px solid rgba(111, 161, 173, 0.45);
+  background: #132a3a;
+  color: #def2ef;
+  font-size: 0.82rem;
+  padding: 0.56rem 0.6rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.pauseOn {
+  background: linear-gradient(180deg, #9f6f1c, #8f4d08);
+  border-color: rgba(255, 198, 92, 0.66);
+  color: #fff4d5;
+}
+
+.hint {
+  font-size: 0.75rem;
+  color: #8daeb9;
+  line-height: 1.4;
+}
+
+@media (max-width: 1120px) {
+  .page {
+    height: auto;
+    min-height: 100dvh;
+    overflow: auto;
+  }
+
+  .shell {
+    height: auto;
+    min-height: calc(100dvh - 1.4rem);
+  }
+
+  .layout {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+
+  .controls {
+    order: -1;
+    overflow: visible;
+  }
+}
+
+@media (max-width: 740px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .headerActions {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .metricGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

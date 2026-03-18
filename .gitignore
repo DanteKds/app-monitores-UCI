@@ -1,0 +1,23 @@
+# Root ignore file for monorepo-like structure
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Python / Streamlit remnants
+**/.venv/
+**/__pycache__/
+*.pyc
+
+# Logs
+*.log
+
+# Local env files
+.env
+.env.*
+
+# Build artifacts
+dist/
+build/
